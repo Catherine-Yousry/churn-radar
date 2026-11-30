@@ -7,7 +7,7 @@ An end-to-end data engineering, business intelligence, machine learning, and app
 ## Live Deployment & Executable Links
 * **Interactive Dashboards (Power BI, Tableau, Looker Studio & Python):** [View Data Visualizations Folder & Live Links](Data%20Visualizations/)
 * **Deployed Web App (Streamlit):** [View Streamlit App Folder & Live Link](Preprocessing%20and%20ML/)
-* **Desktop Executable (C# Windows Forms):** [Desktop Executable.cs](Desktop%20Executable.cs) *(Compile via Visual Studio / .NET SDK to generate the `.exe` binary)*
+* **Desktop Executable (C# Windows Forms):** [View Desktop App Folder & .exe](Desktop%20App/)
 * **Technical Documentation & User Manual:** [View Docs Folder](Docs/)
 
 ---
