@@ -1,0 +1,64 @@
+{
+  "model_name": "Tuned CatBoost",
+  "threshold": 0.44,
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "numeric_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "categorical_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "target_mapping": {
+    "No": 0,
+    "Yes": 1
+  },
+  "random_state": 42,
+  "project_priority_metric": "Recall",
+  "final_selection_metric": "Recall",
+  "threshold_selection_metric": "Precision (Recall >= 0.80)",
+  "test_metrics": {
+    "Accuracy": 0.7239176721078779,
+    "Precision": 0.4884080370942813,
+    "Recall": 0.8449197860962567,
+    "F1": 0.6190009794319294,
+    "ROC-AUC": 0.8483505128006407,
+    "PR-AUC": 0.6680151486290444
+  }
+}
