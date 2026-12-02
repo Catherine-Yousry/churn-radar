@@ -4,8 +4,7 @@ An end-to-end customer churn prediction project built with Python and Scikit-lea
 
 The application is called **Retention Signal**. It uses the saved machine-learning pipeline to estimate a customer's churn risk and flags customers whose predicted churn probability meets or exceeds the selected threshold.
 
-> **Live application:** Add the deployed Streamlit URL here.  
-> **Repository:** Add the GitHub repository URL here.
+> **Live application:** (https://churn-radar-hkc3e6w5ppebkgj3ilv9wh.streamlit.app/).  
 
 ## Application Preview
 
